@@ -4,7 +4,9 @@
 
 * [General](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki)
 * [Variable Declarations](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Variable-Declarations)
-* [Loops](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki)
-* [Functions](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki)
-* [Classes](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki)
-* [Embedded SQF](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki)
+* [Conditional Structures](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Conditional-Structures)
+* [Functions](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Functions)
+* [Class Definitions](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Class-Definition)
+* [Using Classes](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Using-Classes)
+* [Unnamed Scopes](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Unnamed-Scopes)
+* [Embedded SQF](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Embedded-SQF)
