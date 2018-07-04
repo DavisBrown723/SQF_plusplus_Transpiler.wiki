@@ -1,4 +1,8 @@
-SQF++ supports the standard set of conditional structures, although with a more traditional syntax
+SQF++ supports the standard set of conditional structures, although with a more traditional syntax.
+
+Every conditional structure (Except `switch`) also supports a single statement, non-block alternative.
+
+    if (true) _x = player();
 
 
 ***
