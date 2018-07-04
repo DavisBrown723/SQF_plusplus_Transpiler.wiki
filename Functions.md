@@ -10,28 +10,25 @@ Functions also introduce the `return` keyword, which breaks out of the function,
 
 This method body will return the value `1 + 2`
 
-`
-{
-    return 1 + 2;
-}
-`
+    {
+        return 1 + 2;
+    }
 
 If `return` is immediately followed by a semicolon, the function will return no value.
 
-`
-{
-    return;
-}
-`
+    {
+        return;
+    }
+
 ***
 
 # Named Functions
 
 Named functions also contain a name with which the function can be referenced by. The function below can be referenced by the variable `add`.
 
-`
-function add(Number _a, Number _b) { return _a + _b; }
-`
+    function add(Number _a, Number _b) {
+        return _a + _b;
+    }
 
 ***
 
@@ -39,9 +36,9 @@ function add(Number _a, Number _b) { return _a + _b; }
 
 Unnamed functions are functions that can be assigned directly to variables. The function below is created and assigned to the variable `_add`.
 
-`
-var _add = function(Number _a, Number _b) { return _a + _b; }
-`
+var _add = function(Number _a, Number _b) {
+        return _a + _b;
+}
 
 
 ***
@@ -69,7 +66,7 @@ Parameter Types:
 
 ***
 
-# Function Invokation
+# Function Invocation
 
 Functions can be invoked by listing the variable that references the function, followed by the arguments enclosed by parenthesis. The following examples invoke the two `add` functions we declared above.
 
