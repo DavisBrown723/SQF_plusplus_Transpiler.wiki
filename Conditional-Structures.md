@@ -1,0 +1,49 @@
+SQF++ supports the standard set of conditional structures, although with a more traditional syntax
+
+
+***
+# If-Else
+
+`
+if (5 < 1) {
+    // if true ..
+}
+`
+
+`
+if (5 < 1) {
+    // if true ..
+} else {
+    // if false ..
+}
+`
+
+***
+
+# For-Loops
+
+Indexed For-Loop
+
+`for(var _i = 0; _i < 10; _i += 1) {`
+    `_i *= 2;`
+`}`
+
+For-Loop
+
+`for(var _element : _list) {`
+    `// _element refers to the currently iterated element`
+`}`
+
+
+***
+
+# While-Loops
+
+`var _x = 0;`
+
+`
+while (_x < 5) {
+    _x += 1;
+}
+`
+
