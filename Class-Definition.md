@@ -25,6 +25,8 @@ Class ObjectWrapper {
 }
 `
 
+_Constructor and Destructor methods take on the forms of methods named `constructor` and `destructor` respectively._
+
 ## Inheritance
 Classes can also inherit from an arbitrary number of parent classes
 
