@@ -77,3 +77,15 @@ add(1,2);
 `
 _add(1,2);
 `
+
+***
+
+# SQF Commands
+
+SQF commands can be called by invoking the function variable of the same name. Here is an example for each a nular, unary, and binary command.
+
+**Nular**: `player()`
+
+**Unary**: `getDamage(player())`
+
+**Binary**: `setDamage(player(), 0.5);`
