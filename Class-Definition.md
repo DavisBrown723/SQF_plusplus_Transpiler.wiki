@@ -7,7 +7,7 @@ Classes in SQF++ are typically defined within their own containing file. They wi
 ## Definition
 Classes can be defined using a simple format. In the following Example, class `ObjectWrapper` is defined, containing a variable `containedObject` and given a method `isNull` which checks if the contained object is null.
 
-    Class ObjectWrapper {
+    class ObjectWrapper {
         var containedObject = objnull();
 
         function isNull() {
