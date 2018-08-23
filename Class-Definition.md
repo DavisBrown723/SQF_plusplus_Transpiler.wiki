@@ -5,17 +5,17 @@ Classes in SQF++ are typically defined within their own containing file. They wi
 
 
 ## Definition
-Classes can be defined using a simple format. In the following Example, class `ObjectWrapper` is defined, containing a variable `containedObject` and given a method `isNull` which checks if the contained object is null.
+Classes are defined in a basic layout. In the following Example, class `ObjectWrapper` is defined, containing a variable `containedObject` and given a method `isNull` which checks if the contained object is null.
 
     class ObjectWrapper {
         var containedObject = objnull();
 
         function isNull() {
-            return isnull(this.containedObject);
+            return isnull(containedObject);
         }
     }
 
-_Constructor and Destructor methods take on the forms of methods named `constructor` and `destructor` respectively._
+_Constructor and Destructor methods take on the forms of functions named `constructor` and `destructor` respectively._
 
 ## Inheritance
 Classes can also inherit from an arbitrary number of parent classes
