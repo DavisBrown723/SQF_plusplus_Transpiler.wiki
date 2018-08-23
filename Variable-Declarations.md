@@ -8,6 +8,6 @@ _Declaration + Initialization_: `var _x = 5;`
 ***
 
 
-Variables that have already been declared can have their values trivially reassigned
+Variables that have already been declared can have their values reassigned trivially
 
 _Assignment_: `_x = _x + 2;`
