@@ -2,7 +2,7 @@
 
 <h3> Quicklinks
 
-* [How to Use](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/How-to-use)
+* [Getting Started](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Getting-Started)
 * [Variable Declarations](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Variable-Declarations)
 * [Conditional Structures](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Conditional-Structures)
 * [Functions](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Functions)
