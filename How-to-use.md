@@ -1,8 +1,11 @@
-SQF++ Files need to be compiled before they can be called. SQF++ does not currently support non-file strings, but it is on the TODO list.
-
-
 ***
 
-Translating an SQF++ file to SQF
+# Translating an SQF++ string to SQF
 
-    translatedCode = ["file.sqf++"] call generateCode;
+    ["systemchat(5);"] call sqfpp_fnc_compile;
+
+# Translating an SQF++ file to SQF
+
+    ["file.sqf++"] call sqfpp_fnc_compileFile;
+
+Both methods take an optional second parameter - boolean. If true (default), the translated code will be compiled and returned as type CODE. If false, the translated code will be returned as a string.
