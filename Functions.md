@@ -36,9 +36,9 @@ Named functions also contain a name with which the function can be referenced by
 
 Unnamed functions are functions that can be assigned directly to variables. The function below is created and assigned to the variable `_add`.
 
-var _add = function(Number _a, Number _b) {
+    var _add = function(Number _a, Number _b) {
         return _a + _b;
-}
+    }
 
 
 ***
@@ -47,22 +47,24 @@ var _add = function(Number _a, Number _b) {
 
 Functions must declare a parameter list in order to accept parameters from a call-source. In named functions, a parameter list follows the name of the function. In unnamed functions, the parameter list follows the `function` keyword.
 
-A parameter list can declare an arbitrary number of arguments that may be passed to a function. Each parameter must declare a comma-delimited list of valid types that can be passed in for the given parameter. Parameters can also accept a default value if no argument was passed by the call-source. Invoking a function without specifying a valid type for any parameter will result in a compilation error.
+A parameter list can declare an arbitrary number of arguments that may be passed to a function. Each parameter must declare an accepted type that can be passed in for the given parameter. To allow a parameter to accept multiple types, the types must be combined using `_or_` - ex: `Number_or_String_or_Array`. Parameters can also accept a default value if no argument was passed by the call-source. Invoking a function with arguments that do not match the function parameters will result in a runtime error.
 
 Parameter Types:
 * **Any:** Any type
 * **Number:** Any real number
-* **Bool:** true/false
-* **Array:** Array list
-* **String:** String
+* **Bool:**     true/false
+* **Array:**    Array list
+* **String:**   String
 * **Function:** A named or unnamed function.
-* **Object:** Object
-* **Side:** Side Object
-* **Config:** Config Entry
-* **Group:** Group Object
-* **Control:** UI Control Object
-* **Display:** UI Display Object
-* **Thread:** Script ID Handle
+* **Object:**   Object
+* **Side:**     Side Object
+* **Config:**   Config Entry
+* **Group:**    Group Object
+* **Location**  Location Object
+* **Class**     Class Instance
+* **Control:**  UI Control Object
+* **Display:**  UI Display Object
+* **Thread:**   Script ID Handle
 
 ***
 
