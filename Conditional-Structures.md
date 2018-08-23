@@ -28,7 +28,7 @@ Indexed For-Loop
         _i *= 2;
     }
 
-For-Loop
+Foreach-Loop
 
     for(var _element : _list) {
         // _element refers to the currently iterated element
