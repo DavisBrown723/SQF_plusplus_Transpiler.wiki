@@ -1,10 +1,10 @@
 ***
 
-# Translating an SQF++ string to SQF
+# SQF++ string to SQF
 
     ["systemchat(5);"] call sqfpp_fnc_compile;
 
-# Translating an SQF++ file to SQF
+# SQF++ file to SQF
 
     ["file.sqf++"] call sqfpp_fnc_compileFile;
 
