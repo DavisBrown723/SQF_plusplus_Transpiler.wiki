@@ -8,5 +8,5 @@
 * [Functions](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Functions)
 * [Class Definitions](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Class-Definition)
 * [Using Classes](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Using-Classes)
-* [Unnamed Scopes](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Unnamed-Scopes)
+* [Extras](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Extras)
 * [Embedded SQF](https://github.com/DavisBrown723/SQF_plusplus_Transpiler/wiki/Embedded-SQF)
