@@ -22,7 +22,7 @@ Object methods can be accessed using the dot operator, and invoked similarly to 
 
 # Copy Object
 
-Copying an object will create a shallow copy of the supplied instance. No constructor will be called.
+Copying an object will create a shallow copy of the supplied instance. A function named `copy_constructor` will be called if available.
 
 `copy _instance;`
 
