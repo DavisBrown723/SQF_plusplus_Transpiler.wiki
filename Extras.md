@@ -1,3 +1,9 @@
+# Copying Variables
+Variables can be copied using the keyword `copy`. If used on a class instance, the copy constructor will be invoked.
+
+    var _x = 5;
+    var _y = copy _x;
+
 # Unnamed Scopes
 Unnamed scopes create a new scope in which variables can be contained within in order to prevent scope pollution.
 
