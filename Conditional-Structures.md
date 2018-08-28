@@ -20,6 +20,20 @@ Every conditional structure (Except `switch`) also supports a single statement, 
 
 ***
 
+# Else-if
+
+    if (5 < 1) {
+
+    } else if (5 < 2) {
+
+    } else if (5 < 3) {
+
+    } else {
+
+    }
+
+***
+
 # For-Loops
 
 Indexed For-Loop
