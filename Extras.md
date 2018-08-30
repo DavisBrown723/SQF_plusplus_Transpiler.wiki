@@ -1,3 +1,12 @@
+# Lazy Evaluation
+Lazy evaluation is automatically supported in SQF++, no special-construct is needed.
+
+In the following expression, only `5 < 10` will be evaluated.
+
+    if (5 < 10 || 10 < 15) {
+    
+    }
+
 # Copying Variables
 Variables can be copied using the keyword `copy`. If used on a class instance, the copy constructor will be invoked.
 
