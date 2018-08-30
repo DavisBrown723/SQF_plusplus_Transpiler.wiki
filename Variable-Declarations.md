@@ -1,8 +1,14 @@
 There are 2 ways to declare the existence of a variable.
 
-_Declaration_: `var _x;`
+**Declaration**:
 
-_Declaration + Initialization_: `var _x = 5;`
+    var _x;
+    var globalX;
+
+**Declaration + Initialization**:
+
+    var _x = 5;
+    var globalX = 5;
 
 
 ***
@@ -10,4 +16,6 @@ _Declaration + Initialization_: `var _x = 5;`
 
 Variables that have already been declared can have their values reassigned trivially
 
-_Assignment_: `_x = _x + 2;`
+**Assignment**:
+
+    _x = _x + 2;
