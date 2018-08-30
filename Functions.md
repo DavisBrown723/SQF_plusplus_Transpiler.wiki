@@ -1,4 +1,4 @@
-Functions in SQF can take on two forms:
+Functions in SQF++ can take on two forms:
 * Named Functions
 * Unnamed Functions
 
